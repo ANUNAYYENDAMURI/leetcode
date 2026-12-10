@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1832-check-if-the-sentence-is-pangram](https://github.com/ANUNAYYENDAMURI/leetcode/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/ANUNAYYENDAMURI/leetcode/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2295-replace-elements-in-an-array](https://github.com/ANUNAYYENDAMURI/leetcode/tree/master/2295-replace-elements-in-an-array) |
+| [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/ANUNAYYENDAMURI/leetcode/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/ANUNAYYENDAMURI/leetcode/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/ANUNAYYENDAMURI/leetcode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 ## String
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0561-array-partition](https://github.com/ANUNAYYENDAMURI/leetcode/tree/master/0561-array-partition) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/ANUNAYYENDAMURI/leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/ANUNAYYENDAMURI/leetcode/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
+| [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/ANUNAYYENDAMURI/leetcode/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ANUNAYYENDAMURI/leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 ## Bracket Sequences
 |  |
@@ -98,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2215-find-the-difference-of-two-arrays](https://github.com/ANUNAYYENDAMURI/leetcode/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2295-replace-elements-in-an-array](https://github.com/ANUNAYYENDAMURI/leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/ANUNAYYENDAMURI/leetcode/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
+| [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/ANUNAYYENDAMURI/leetcode/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ANUNAYYENDAMURI/leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/ANUNAYYENDAMURI/leetcode/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/ANUNAYYENDAMURI/leetcode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -123,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0658-find-k-closest-elements](https://github.com/ANUNAYYENDAMURI/leetcode/tree/master/0658-find-k-closest-elements) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/ANUNAYYENDAMURI/leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/ANUNAYYENDAMURI/leetcode/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
+| [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/ANUNAYYENDAMURI/leetcode/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 ## Ternary Search
 |  |
 | ------- |
@@ -139,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0658-find-k-closest-elements](https://github.com/ANUNAYYENDAMURI/leetcode/tree/master/0658-find-k-closest-elements) |
 | [0977-squares-of-a-sorted-array](https://github.com/ANUNAYYENDAMURI/leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/ANUNAYYENDAMURI/leetcode/tree/master/1051-height-checker) |
+| [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/ANUNAYYENDAMURI/leetcode/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ANUNAYYENDAMURI/leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 ## Counting
 |  |
